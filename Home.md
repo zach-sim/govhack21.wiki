@@ -8,7 +8,7 @@ Currently we have information from governments that we rely on the most, mainstr
 
 ### Solution
 
-We have created a site that gives Factual info in locations of interest.
+We have created a website that gives Factual info in locations of interest.
 Provide timely data on cases
 Info on locations of test centres and vaccination centres.
 
